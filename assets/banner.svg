@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Edoardo Ursi. AI, real-time 3D and front-end development">
+<rect width="1200" height="300" rx="16" fill="#111214"/>
+<g fill="none" stroke="#3FD3FF" stroke-width="2"><path d="M760 80 C830 80 830 150 900 150"/><path d="M760 220 C830 220 830 150 900 150"/><path d="M1040 150 H1200"/></g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" text-anchor="middle">
+<g fill="#1C1E22" stroke="#3A3D44" stroke-width="1.5"><rect x="620" y="55" width="140" height="50" rx="8"/><rect x="620" y="195" width="140" height="50" rx="8"/></g>
+<rect x="900" y="120" width="140" height="60" rx="8" fill="#FF7A1A"/>
+<text x="690" y="86" fill="#ECE8E1">3D</text><text x="690" y="226" fill="#ECE8E1">Code</text><text x="970" y="156" fill="#111214" font-weight="700">AI</text></g>
+<g fill="#FF7A1A"><circle cx="760" cy="80" r="5"/><circle cx="760" cy="220" r="5"/></g>
+<g font-family="Figtree,Segoe UI,Helvetica,Arial,sans-serif"><text x="60" y="150" font-size="68" font-weight="800" fill="#ECE8E1">Edoardo Ursi</text>
+<text x="62" y="195" font-size="23" fill="#FF7A1A">AI, real-time 3D and front-end development</text></g>
+</svg>
